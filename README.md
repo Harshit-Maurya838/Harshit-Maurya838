@@ -90,6 +90,12 @@ Currently building:
 
 ## Featured Projects
 
+### [`Throttlr`](https://github.com/Harshit-Maurya838/throttlr) - Standalone Rate Limiter Service
+> Networked Token Bucket & Sliding Window API
+- **Atomic Concurrency Safety** using Redis Lua scripts — zero token over-allocation proven under 1,000+ simultaneous requests
+- **Dual Algorithm Support** — Token Bucket and Sliding Window Counter, selectable per client via admin API
+- **Load-Tested at 500+ RPS** with sub-5ms p95 latency and a documented, honest correctness report
+
 ### [`FinSmart`](https://github.com/Harshit-Maurya838/FinSmart) - Financial Helper
 > Smart Bill Receipt Reader
 
