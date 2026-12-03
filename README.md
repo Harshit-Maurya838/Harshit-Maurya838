@@ -90,21 +90,11 @@ Currently building:
 
 <img src="./asset/heading-projects.svg" alt="Featured Projects" width="100%" />
 
-### [`Throttlr`](https://github.com/Harshit-Maurya838/throttlr) - Standalone Rate Limiter Service
-> Networked Token Bucket & Sliding Window API
-- **Atomic Concurrency Safety** using Redis Lua scripts — zero token over-allocation proven under 1,000+ simultaneous requests
-- **Dual Algorithm Support** — Token Bucket and Sliding Window Counter, selectable per client via admin API
-- **Load-Tested at 500+ RPS** with sub-5ms p95 latency and a documented, honest correctness report
+<p align="center"><a href="https://github.com/Harshit-Maurya838/throttlr"><img src="./asset/project-throttlr.svg" alt="Throttlr — Standalone Rate Limiter Service: atomic Redis Lua token allocation, Token Bucket and Sliding Window algorithms, load-tested at 500+ RPS with sub-5ms p95" width="100%" /></a></p>
 
-### [`FinSmart`](https://github.com/Harshit-Maurya838/FinSmart) - Financial Helper
-> Smart Bill Receipt Reader
+<p align="center"><a href="https://github.com/Harshit-Maurya838/FinSmart"><img src="./asset/project-finsmart.svg" alt="FinSmart — Financial Helper: bill receipt analysis and AI monthly report generator" width="100%" /></a></p>
 
-- **Analysis of Bill Receipts** using the scanners
-- **AI Monthly Report Generator** — Based on income and expenses
-
-### [`Oasis Project`](https://github.com/Harshit-Maurya838/oasis) - New Aged Carting System
-> Cache Based Carting System
-- Oasis is a full-stack platform using a Redis cache system to optimize backend performance. It demonstrates advanced session management and scalable API architecture.
+<p align="center"><a href="https://github.com/Harshit-Maurya838/oasis"><img src="./asset/project-oasis.svg" alt="Oasis Project — New Aged Carting System: full-stack Redis-cached carting platform with session management and scalable APIs" width="100%" /></a></p>
 
 ---
 
@@ -119,7 +109,6 @@ Currently building:
 
 <!-- ![GitHub Stats](https://github-readme-stats-fast.vercel.app/api?username=Harshit-Maurya838&show_icons=true&theme=tokyonight) -->
 
-
 </div>
 
 ---
@@ -130,23 +119,9 @@ Currently building:
 
 [![Codeforces Stats](https://codeforces-readme-stats.vercel.app/api/card?username=harshitonlinux&theme=tokyonight&disable_animations=false&show_icons=true&force_username=true)](https://codeforces.com/profile/harshitonlinux)
 
-
-<!-- [![LeetCode Stats](https://leetcode-stats-six.vercel.app/?username=&theme=dark)](https://leetcode.com/) -->
-
 </div>
 
 ---
-
-<!-- ## 🏆 Achievements
-
-| Award | Event | Detail |
-|---|---|---|
-| 🥇 **1st Place** | HHHHHHHH |
-| 🥇 **1st Place** | HHHH | HHHH |
-| 🏅 **Top 100 / 2000+** | HHHH | HHHHHHD |
-| ⚔️ **Expert (~1675)** | HHHHH | HHHHHHH |
-
---- -->
 
 <img src="./asset/heading-connect.svg" alt="Connect" width="100%" />
 
@@ -162,6 +137,8 @@ Currently building:
 ---
 
 <div align="center">
+
+<img src="./asset/footer.svg" alt="Thanks for visiting" width="100%" />
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Harshit-Maurya838&abbreviated=true&style=flat-square&color=0B1A3A)
 
