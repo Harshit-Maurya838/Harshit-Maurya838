@@ -1,8 +1,8 @@
 <div align="center">
 
-# Harshit Maurya
+<img src="./asset/banner.svg" alt="Harshit Maurya — a ronin under the moon by a starlit lake" width="100%" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Backend+Engineer+%7C+Distributed+Systems;Full+Stack+Developer+%7C+Devops)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=7FE7FF&center=true&vCenter=true&width=480&lines=Backend+Engineer+%7C+Distributed+Systems;Full+Stack+Developer+%7C+Devops)](https://git.io/typing-svg)
 
 </div>
 
@@ -10,10 +10,10 @@
 
 <div align="center">
 
-![Backend Engineer](https://img.shields.io/badge/Backend%20Engineer-0A0A0A?style=for-the-badge&logo=serverless&logoColor=00D9FF)
-![Low Latency Systems](https://img.shields.io/badge/Low%20Latency%20Systems-0A0A0A?style=for-the-badge&logo=lightning&logoColor=FFD700)
-![Concurrency Enthusiast](https://img.shields.io/badge/Concurrency%20Enthusiast-0A0A0A?style=for-the-badge&logo=apachekafka&logoColor=FF6B6B)
-![Open Source Contributor](https://img.shields.io/badge/Open%20Source%20Contributor-0A0A0A?style=for-the-badge&logo=github&logoColor=7EE787)
+![Backend Engineer](https://img.shields.io/badge/Backend%20Engineer-0B1A3A?style=for-the-badge&logo=serverless&logoColor=7FE7FF)
+![Low Latency Systems](https://img.shields.io/badge/Low%20Latency%20Systems-0B1A3A?style=for-the-badge&logo=lightning&logoColor=EAF6FF)
+![Concurrency Enthusiast](https://img.shields.io/badge/Concurrency%20Enthusiast-0B1A3A?style=for-the-badge&logo=apachekafka&logoColor=5FF4FF)
+![Open Source Contributor](https://img.shields.io/badge/Open%20Source%20Contributor-0B1A3A?style=for-the-badge&logo=github&logoColor=9FC9FF)
 
 </div>
 
@@ -128,7 +128,7 @@ Currently building:
 
 <div align="center">
 
-[![Codeforces Stats](https://codeforces-readme-stats.vercel.app/api/card?username=harshitonlinux&theme=radical&disable_animations=false&show_icons=true&force_username=true)](https://codeforces.com/profile/harshitonlinux)
+[![Codeforces Stats](https://codeforces-readme-stats.vercel.app/api/card?username=harshitonlinux&theme=tokyonight&disable_animations=false&show_icons=true&force_username=true)](https://codeforces.com/profile/harshitonlinux)
 
 
 <!-- [![LeetCode Stats](https://leetcode-stats-six.vercel.app/?username=&theme=dark)](https://leetcode.com/) -->
@@ -163,6 +163,6 @@ Currently building:
 
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=Harshit-Maurya838&abbreviated=true&style=flat-square)
+![Profile Views](https://komarev.com/ghpvc/?username=Harshit-Maurya838&abbreviated=true&style=flat-square&color=0B1A3A)
 
 </div>
