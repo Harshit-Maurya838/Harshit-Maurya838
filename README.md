@@ -19,7 +19,7 @@
 
 ---
 
-## About Me
+<img src="./asset/heading-about.svg" alt="About Me" width="100%" />
 
 Specializing in distributed systems, real-time systems, and AI applications. Systems engineering with a preference for building scalable and correct systems with performance being an absolute constraint from the very beginning.
 
@@ -34,7 +34,7 @@ Currently building:
 
 ---
 
-## 🛠 Tech Stack
+<img src="./asset/heading-stack.svg" alt="Tech Stack" width="100%" />
 
 **💻 Languages**
 
@@ -88,7 +88,7 @@ Currently building:
 
 ---
 
-## Featured Projects
+<img src="./asset/heading-projects.svg" alt="Featured Projects" width="100%" />
 
 ### [`Throttlr`](https://github.com/Harshit-Maurya838/throttlr) - Standalone Rate Limiter Service
 > Networked Token Bucket & Sliding Window API
@@ -108,7 +108,7 @@ Currently building:
 
 ---
 
-## 📈 GitHub Activity
+<img src="./asset/heading-activity.svg" alt="GitHub Activity" width="100%" />
 
 <div align="center">
 <div style="position: relative; width: 100%;">
@@ -124,7 +124,7 @@ Currently building:
 
 ---
 
-## 📊 Competitive Programming
+<img src="./asset/heading-cp.svg" alt="Competitive Programming" width="100%" />
 
 <div align="center">
 
@@ -148,7 +148,7 @@ Currently building:
 
 --- -->
 
-## 🤝 Connect
+<img src="./asset/heading-connect.svg" alt="Connect" width="100%" />
 
 <div align="center">
 
